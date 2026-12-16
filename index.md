@@ -28,7 +28,7 @@ My research focuses on applying remote sensing to better understand when, where,
 - **December 2026:** I chaired the Poster, GeoBurst and Oral sessions on *Spatiotemporal Dynamics of Forest Disturbance and Recovery* at AGU 2026!
 - **December 2026:** I presented my work on *Earth Observation for Assessing Tropical Secondary Forest Recovery in the Congo Basin* at AGU 2026!
 - **December 2026:** I presented my work on *Toward Near-Real-Time Large-Scale Monitoring of Tropical Forest Disturbances Using Harmonized Landsat and Sentinel-2 Data* as a poster at AGU 2026!
-- **October 2026:** I participated ESA’s EarthCODE Hackathon 2026 at ESA-ESRIN in Frascati, Italy!
+- **December 2026:** I participated ESA’s EarthCODE Hackathon 2026 at ESA-ESRIN in Frascati, Italy!
 - **November 2026:** I served as a guest lecturer for Conservation and Restoration Ecology course at ETH, Zürich!
 - **November 2026:**  I’m excited to share that I gave a seminar talk at University of North Georgia!
 - **November 2026:** I am excited to share that my co-authored paper,*Assessing Dothistroma needle blight severity in Pinus radiata using UAV multispectral imagery*, has been accepted for publication in *International Journal of Applied Earth Observation and Geoinformation*!
